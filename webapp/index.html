@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pong</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="court" width="960" height="540"></canvas>
+      <section id="overlay" class="overlay">
+        <h1>Pong</h1>
+        <p id="result" class="result" hidden></p>
+        <div class="sides">
+          <label class="side-left">
+            Left
+            <select id="left-mode"></select>
+          </label>
+          <label class="side-right">
+            Right
+            <select id="right-mode"></select>
+          </label>
+        </div>
+        <p class="hint">Left: W / S · Right: ↑ / ↓</p>
+        <button id="start" type="button">Start</button>
+      </section>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
