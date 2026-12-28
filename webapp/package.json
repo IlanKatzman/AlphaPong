@@ -1,5 +1,5 @@
 {
-  "name": "pong-ai",
+  "name": "alphapong",
   "private": true,
   "version": "0.1.0",
   "type": "module",

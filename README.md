@@ -1,6 +1,4 @@
-# pong-ai
-
-Browser Pong with a mode picker for each side.
+# alphaPong
 
 ```bash
 cd webapp
