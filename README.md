@@ -1,4 +1,4 @@
-# alphaPong
+# AlphaPong
 
 ```bash
 cd webapp
