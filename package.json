@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "eval:tracker": "node eval/tracker-vs-tracker.js"
+    "eval:tracker": "node eval/tracker-vs-tracker.js",
+    "eval:random": "node eval/random-vs-tracker.js"
   }
 }
